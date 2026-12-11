@@ -4,7 +4,7 @@ import mysql from "mysql"
 export const db = mysql.createConnection({
 host:"localhost",
 user: "root",
-password: "jana1234",
+password: process.env.DB_PASSWORD || "",
 database: "crud"
 
 
